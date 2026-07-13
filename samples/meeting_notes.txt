@@ -1,0 +1,27 @@
+Meeting Notes — Product Planning
+Date: March 15, 2024
+Location: Acme Corp HQ, San Francisco
+
+Attendees:
+- Sarah Chen (Product Manager, Acme Corp)
+- James Okafor (Engineering Lead, Acme Corp)
+- Dr. Maria Lopez (Advisor, Stanford AI Lab)
+
+Agenda:
+1. Review Q1 roadmap for Nova Analytics Platform
+2. Discuss partnership timeline with DataStream Inc.
+
+Key Decisions:
+- Launch beta on April 30, 2024
+- DataStream Inc. will provide real-time ingestion APIs
+- Sarah Chen owns go-to-market; James Okafor owns technical delivery
+
+Action Items:
+- James Okafor: deliver API integration spec by March 22, 2024
+- Sarah Chen: schedule customer interviews for March 18, 2024
+- Dr. Maria Lopez: review privacy compliance checklist by March 20, 2024
+
+Notes:
+Acme Corp and DataStream Inc. agreed to a strategic partnership announced internally on March 10, 2024. The Nova Analytics Platform targets enterprise customers in healthcare and finance.
+
+Next meeting: April 1, 2024 at 10:00 AM PT.

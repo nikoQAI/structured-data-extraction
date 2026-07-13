@@ -1,0 +1,4 @@
+# Sample web URLs for live extraction testing
+# Run: python cli.py extract "$(head -1 samples/web_article.url | grep -v '^#')"
+
+https://en.wikipedia.org/wiki/Structured_data
